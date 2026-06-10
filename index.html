@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bakmie Medan Buatan NaiNai - Restoran Chinese Medan terbaik di Gading Serpong. Bakmie, Kwetiau, Nasi Goreng, dan Dimsum Frozen. Pesan via WhatsApp, GoFood & GrabFood.">
+    <meta name="keywords" content="Bakmie Medan, Dimsum, Gading Serpong, NaiNai, Chinese Food, Kwetiau, Nasi Goreng Medan">
+    <title>Bakmie Medan Buatan NaiNai | Sejak 2024</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">
+                <img src="assets/images/logo.jpg" alt="Bakmie Medan Buatan NaiNai Logo" class="nav-logo-img">
+                <span class="nav-brand">Buatan NaiNai</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+                <li><a href="#unggulan" class="nav-link">Menu Unggulan</a></li>
+                <li><a href="#menu" class="nav-link">Daftar Menu</a></li>
+                <li><a href="#pesan" class="nav-link">Pesan Sekarang</a></li>
+                <li><a href="#kontak" class="nav-link">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="beranda">
+        <div class="hero-bg">
+            <img src="assets/images/hero-bg.png" alt="" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-logo-wrapper" data-aos="fade-down">
+                <img src="assets/images/logo.jpg" alt="Bakmie Medan Buatan NaiNai" class="hero-logo">
+            </div>
+            <h1 class="hero-title" data-aos="fade-up">
+                <span class="hero-title-sub">Cita Rasa Autentik</span>
+                Bakmie Medan<br>Buatan NaiNai
+            </h1>
+            <p class="hero-desc" data-aos="fade-up" data-aos-delay="200">
+                Nikmati kelezatan masakan Chinese Medan yang dibuat dengan resep turun-temurun, 
+                penuh cinta dari NaiNai untuk keluarga Anda.
+            </p>
+            <div class="hero-cta" data-aos="fade-up" data-aos-delay="400">
+                <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+                <a href="https://wa.me/6281292498669?text=Halo%20NaiNai%2C%20saya%20mau%20pesan" class="btn btn-outline" target="_blank" rel="noopener">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    Pesan via WhatsApp
+                </a>
+            </div>
+            <div class="hero-scroll-indicator">
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Dishes -->
+    <section class="featured" id="unggulan">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">⭐ Pilihan Terbaik</span>
+                <h2 class="section-title">Menu Unggulan Kami</h2>
+                <p class="section-subtitle">Tiga hidangan favorit yang paling banyak dipesan oleh pelanggan setia NaiNai</p>
+                <div class="title-ornament">
+                    <span class="ornament-line"></span>
+                    <span class="ornament-icon">🥢</span>
+                    <span class="ornament-line"></span>
+                </div>
+            </div>
+            <div class="featured-grid">
+                <!-- Featured 1 -->
+                <div class="featured-card" data-aos="fade-up">
+                    <div class="featured-card-badge">🏆 Best Seller</div>
+                    <div class="featured-card-img">
+                        <img src="assets/images/bakmie-special.jpeg" alt="Bakmie Medan Special Komplit">
+                        <div class="featured-card-overlay">
+                            <span class="price-tag">Rp 65.000</span>
+                        </div>
+                    </div>
+                    <div class="featured-card-body">
+                        <h3 class="featured-card-title">Bakmie Medan Special Komplit</h3>
+                        <p class="featured-card-desc">Mie telur khas Medan dengan topping lengkap: char siu, pangsit, telur rebus, daging cincang, dan bawang goreng. Kuah kaldu yang gurih dan kaya rasa.</p>
+                        <div class="featured-card-tags">
+                            <span class="tag">Signature</span>
+                            <span class="tag">Komplit</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Featured 2 -->
+                <div class="featured-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="featured-card-badge">🔥 Favorit</div>
+                    <div class="featured-card-img">
+                        <img src="assets/images/nasi-goreng.jpeg" alt="Nasi Goreng Medan">
+                        <div class="featured-card-overlay">
+                            <span class="price-tag">Rp 65.000</span>
+                        </div>
+                    </div>
+                    <div class="featured-card-body">
+                        <h3 class="featured-card-title">Nasi Goreng Medan</h3>
+                        <p class="featured-card-desc">Nasi goreng wok hei dengan bumbu khas Medan, dilengkapi udang, lap cheong, bakso ikan, dan telur. Cita rasa smoky yang menggugah selera.</p>
+                        <div class="featured-card-tags">
+                            <span class="tag">Wok Hei</span>
+                            <span class="tag">Komplit</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Featured 3 -->
+                <div class="featured-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="featured-card-badge">👨‍🍳 Chef's Pick</div>
+                    <div class="featured-card-img">
+                        <img src="assets/images/kwetiaw-goreng.jpeg" alt="Kwetiau Goreng Medan">
+                        <div class="featured-card-overlay">
+                            <span class="price-tag">Rp 65.000</span>
+                        </div>
+                    </div>
+                    <div class="featured-card-body">
+                        <h3 class="featured-card-title">Kwetiau Goreng Medan</h3>
+                        <p class="featured-card-desc">Kwetiau lebar digoreng dengan api besar, bersama udang segar, lap cheong, bakso ikan, tauge, dan sayuran. Tekstur kenyal dan rasa yang autentik.</p>
+                        <div class="featured-card-tags">
+                            <span class="tag">Klasik</span>
+                            <span class="tag">Komplit</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">📜 Daftar Menu</span>
+                <h2 class="section-title">Menu Lengkap Kami</h2>
+                <p class="section-subtitle">Dari dimsum frozen hingga makanan berat khas Medan, semua dibuat dengan bahan segar pilihan</p>
+                <div class="title-ornament">
+                    <span class="ornament-line"></span>
+                    <span class="ornament-icon">🍜</span>
+                    <span class="ornament-line"></span>
+                </div>
+            </div>
+
+            <!-- Menu Tabs -->
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-tab="makanan-berat" id="tab-makanan-berat">
+                    <span class="tab-icon">🍜</span>
+                    Makanan Berat
+                </button>
+                <button class="menu-tab" data-tab="dimsum" id="tab-dimsum">
+                    <span class="tab-icon">🥟</span>
+                    Dimsum Frozen
+                </button>
+                <button class="menu-tab" data-tab="minuman" id="tab-minuman">
+                    <span class="tab-icon">🧊</span>
+                    Minuman
+                </button>
+            </div>
+
+            <!-- Makanan Berat -->
+            <div class="menu-content active" id="content-makanan-berat">
+                <!-- Menu Rebus -->
+                <div class="menu-category" data-aos="fade-up">
+                    <div class="category-header">
+                        <div class="category-icon">🍲</div>
+                        <div>
+                            <h3 class="category-title">Aneka Menu Rebus</h3>
+                            <p class="category-desc">Pilihan mie, kwetiau, dan bihun kuah dengan kaldu spesial</p>
+                        </div>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4 class="menu-item-name">Bakmie / Kwetiau / Bihun Polos</h4>
+                                <p class="menu-item-desc">Mie / kwetiau / bihun rebus dengan kuah kaldu bening</p>
+                            </div>
+                            <span class="menu-item-price">Rp 25.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4 class="menu-item-name">Bakmie / Kwetiau / Bihun Biasa</h4>
+                                <p class="menu-item-desc">Dengan topping standar dan kuah kaldu gurih</p>
+                            </div>
+                            <span class="menu-item-price">Rp 35.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4 class="menu-item-name">Bakmie / Kwetiau / Bihun Special ⭐</h4>
+                                <p class="menu-item-desc">Topping lebih lengkap dengan daging pilihan</p>
+                            </div>
+                            <span class="menu-item-price">Rp 50.000</span>
+                        </div>
+                        <div class="menu-item highlight">
+                            <div class="menu-item-info">
+                                <h4 class="menu-item-name">Bakmie / Kwetiau / Bihun Komplit 🏆</h4>
+                                <p class="menu-item-desc">Semua topping lengkap: char siu, pangsit, telur, daging cincang</p>
+                            </div>
+                            <span class="menu-item-price">Rp 65.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4 class="menu-item-name">Pangsit</h4>
+                                <p class="menu-item-desc">Isi 5 pcs pangsit kuah</p>
+                            </div>
+                            <span class="menu-item-price">Rp 30.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Goreng -->
+                <div class="menu-category" data-aos="fade-up">
+                    <div class="category-header">
+                        <div class="category-icon">🔥</div>
+                        <div>
+                            <h3 class="category-title">Aneka Menu Goreng</h3>
+                            <p class="category-desc">Nasi, kwetiau, mie & bihun goreng dengan wok hei khas Medan</p>
+                        </div>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4 class="menu-item-name">Nasi / Kwetiau / Mie / Bihun Goreng Telor</h4>
+                                <p class="menu-item-desc">Goreng klasik dengan telur</p>
+                            </div>
+                            <span class="menu-item-price">Rp 30.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4 class="menu-item-name">Nasi / Kwetiau / Mie / Bihun Goreng Babi</h4>
+                                <p class="menu-item-desc">Dengan potongan daging babi pilihan</p>
+                            </div>
+                            <span class="menu-item-price">Rp 45.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4 class="menu-item-name">Nasi / Kwetiau / Mie / Bihun Goreng Seafood</h4>
+                                <p class="menu-item-desc">Dengan udang, cumi, dan seafood segar</p>
+                            </div>
+                            <span class="menu-item-price">Rp 45.000</span>
+                        </div>
+                        <div class="menu-item highlight">
+                            <div class="menu-item-info">
+                                <h4 class="menu-item-name">Nasi / Kwetiau / Mie / Bihun Goreng Komplit 🏆</h4>
+                                <p class="menu-item-desc">Semua topping: babi, seafood, telur, dan sayuran lengkap</p>
+                            </div>
+                            <span class="menu-item-price">Rp 65.000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dimsum -->
+            <div class="menu-content" id="content-dimsum">
+                <div class="dimsum-intro" data-aos="fade-up">
+                    <div class="dimsum-intro-img">
+                        <img src="assets/images/dimsum-featured.jpeg" alt="Aneka Dimsum NaiNai">
+                    </div>
+                    <div class="dimsum-intro-text">
+                        <h3>Aneka Dimsum Frozen</h3>
+                        <p>Dimsum frozen buatan tangan dengan bahan-bahan berkualitas. Praktis, tinggal kukus 10-15 menit, siap disajikan untuk keluarga!</p>
+                        <p class="dimsum-note">📦 Tersedia dalam kemasan 10pc, 25pc, dan 50pc</p>
+                    </div>
+                </div>
+
+                <div class="dimsum-grid">
+                    <!-- Dimsum Ayam -->
+                    <div class="dimsum-card" data-aos="fade-up">
+                        <div class="dimsum-card-header">
+                            <h4 class="dimsum-card-title">Dimsum Ayam ⭐⭐</h4>
+                        </div>
+                        <div class="dimsum-card-prices">
+                            <div class="dimsum-price-row">
+                                <span>Isi 10 pcs</span>
+                                <span class="dimsum-price">Rp 42.000</span>
+                            </div>
+                            <div class="dimsum-price-row">
+                                <span>Isi 25 pcs</span>
+                                <span class="dimsum-price">Rp 90.000</span>
+                            </div>
+                            <div class="dimsum-price-row">
+                                <span>Isi 50 pcs</span>
+                                <span class="dimsum-price">Rp 155.000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dimsum Nori -->
+                    <div class="dimsum-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="dimsum-card-header">
+                            <h4 class="dimsum-card-title">Dimsum Nori ⭐⭐</h4>
+                        </div>
+                        <div class="dimsum-card-prices">
+                            <div class="dimsum-price-row">
+                                <span>Isi 10 pcs</span>
+                                <span class="dimsum-price">Rp 50.000</span>
+                            </div>
+                            <div class="dimsum-price-row">
+                                <span>Isi 25 pcs</span>
+                                <span class="dimsum-price">Rp 118.000</span>
+                            </div>
+                            <div class="dimsum-price-row">
+                                <span>Isi 50 pcs</span>
+                                <span class="dimsum-price">Rp 200.000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dimsum Mercon -->
+                    <div class="dimsum-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="dimsum-card-header">
+                            <h4 class="dimsum-card-title">Dimsum Mercon 🌶️</h4>
+                        </div>
+                        <div class="dimsum-card-prices">
+                            <div class="dimsum-price-row">
+                                <span>Isi 10 pcs</span>
+                                <span class="dimsum-price">Rp 48.000</span>
+                            </div>
+                            <div class="dimsum-price-row">
+                                <span>Isi 25 pcs</span>
+                                <span class="dimsum-price">Rp 105.000</span>
+                            </div>
+                            <div class="dimsum-price-row">
+                                <span>Isi 50 pcs</span>
+                                <span class="dimsum-price">Rp 175.000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Keju Lumer -->
+                    <div class="dimsum-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="dimsum-card-header">
+                            <h4 class="dimsum-card-title">Keju Lumer 🧀</h4>
+                        </div>
+                        <div class="dimsum-card-prices">
+                            <div class="dimsum-price-row">
+                                <span>Isi 10 pcs</span>
+                                <span class="dimsum-price">Rp 50.000</span>
+                            </div>
+                            <div class="dimsum-price-row">
+                                <span>Isi 25 pcs</span>
+                                <span class="dimsum-price">Rp 118.000</span>
+                            </div>
+                            <div class="dimsum-price-row">
+                                <span>Isi 50 pcs</span>
+                                <span class="dimsum-price">Rp 200.000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hekeng Ayam -->
+                    <div class="dimsum-card" data-aos="fade-up">
+                        <div class="dimsum-card-header">
+                            <h4 class="dimsum-card-title">Hekeng Ayam ⭐⭐</h4>
+                        </div>
+                        <div class="dimsum-card-prices">
+                            <div class="dimsum-price-row">
+                                <span>Isi 25 pcs</span>
+                                <span class="dimsum-price">Rp 120.000</span>
+                            </div>
+                            <div class="dimsum-price-row">
+                                <span>Isi 50 pcs</span>
+                                <span class="dimsum-price">Rp 200.000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dimsum Mix -->
+                    <div class="dimsum-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="dimsum-card-header">
+                            <h4 class="dimsum-card-title">Dimsum Mix 🎉</h4>
+                        </div>
+                        <div class="dimsum-card-prices">
+                            <div class="dimsum-price-row">
+                                <span>50 pcs (Ayam 40 + Nori 10)</span>
+                                <span class="dimsum-price">Rp 170.000</span>
+                            </div>
+                            <div class="dimsum-price-row">
+                                <span>50 pcs (Ayam 25 + Nori 25)</span>
+                                <span class="dimsum-price">Rp 185.000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- BIG Monster -->
+                    <div class="dimsum-card dimsum-card-wide" data-aos="fade-up" data-aos-delay="200">
+                        <div class="dimsum-card-header">
+                            <h4 class="dimsum-card-title">BIG Monster 👹</h4>
+                            <span class="dimsum-card-subtitle">Dimsum ukuran jumbo!</span>
+                        </div>
+                        <div class="dimsum-card-prices">
+                            <div class="dimsum-price-row">
+                                <span>Isi Ayam Cincang</span>
+                                <span class="dimsum-price">Rp 55.000</span>
+                            </div>
+                            <div class="dimsum-price-row">
+                                <span>Isi Ayam Mercon</span>
+                                <span class="dimsum-price">Rp 55.000</span>
+                            </div>
+                            <div class="dimsum-price-row">
+                                <span>Isi Keju Mozzarella</span>
+                                <span class="dimsum-price">Rp 55.000</span>
+                            </div>
+                            <div class="dimsum-price-row">
+                                <span>Isi Keju Lumer</span>
+                                <span class="dimsum-price">Rp 55.000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sauces -->
+                    <div class="dimsum-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="dimsum-card-header">
+                            <h4 class="dimsum-card-title">Saus & Pelengkap 🌶️</h4>
+                        </div>
+                        <div class="dimsum-card-prices">
+                            <div class="dimsum-price-row">
+                                <span>Chili Oil</span>
+                                <span class="dimsum-price">Rp 55.000</span>
+                            </div>
+                            <div class="dimsum-price-row">
+                                <span>Saus Mentai</span>
+                                <span class="dimsum-price">Rp 45.000</span>
+                            </div>
+                            <div class="dimsum-price-row">
+                                <span>Saus Merah</span>
+                                <span class="dimsum-price">Rp 30.000</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Minuman -->
+            <div class="menu-content" id="content-minuman">
+                <div class="menu-category" data-aos="fade-up">
+                    <div class="category-header">
+                        <div class="category-icon">🥤</div>
+                        <div>
+                            <h3 class="category-title">Minuman</h3>
+                            <p class="category-desc">Pelengkap sempurna untuk hidangan Anda</p>
+                        </div>
+                    </div>
+                    <div class="menu-items drinks-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4 class="menu-item-name">Es Teh Tawar</h4>
+                            </div>
+                            <span class="menu-item-price">Rp 3.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4 class="menu-item-name">Es Teh Manis</h4>
+                            </div>
+                            <span class="menu-item-price">Rp 7.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4 class="menu-item-name">Es Teh Vanilla Pandan</h4>
+                            </div>
+                            <span class="menu-item-price">Rp 10.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4 class="menu-item-name">Es Sirup Kurnia</h4>
+                            </div>
+                            <span class="menu-item-price">Rp 12.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4 class="menu-item-name">Es Sirup Markisa</h4>
+                            </div>
+                            <span class="menu-item-price">Rp 15.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4 class="menu-item-name">Es Badak</h4>
+                            </div>
+                            <span class="menu-item-price">Rp 18.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4 class="menu-item-name">Air Mineral</h4>
+                            </div>
+                            <span class="menu-item-price">Rp 5.000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section class="order-section" id="pesan">
+        <div class="container">
+            <div class="section-header section-header-light">
+                <span class="section-tag">🛵 Pesan Sekarang</span>
+                <h2 class="section-title">Pesan Dari Mana Saja</h2>
+                <p class="section-subtitle">Pilih cara pemesanan yang paling nyaman untuk Anda</p>
+                <div class="title-ornament">
+                    <span class="ornament-line ornament-line-light"></span>
+                    <span class="ornament-icon">📲</span>
+                    <span class="ornament-line ornament-line-light"></span>
+                </div>
+            </div>
+            <div class="order-grid">
+                <!-- WhatsApp -->
+                <a href="https://wa.me/6281292498669?text=Halo%20NaiNai%2C%20saya%20mau%20pesan" class="order-card order-whatsapp" target="_blank" rel="noopener" id="btn-whatsapp">
+                    <div class="order-card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    </div>
+                    <h3 class="order-card-title">WhatsApp</h3>
+                    <p class="order-card-desc">Chat langsung dengan kami untuk pesan makanan atau dimsum frozen</p>
+                    <span class="order-card-cta">Hubungi Kami →</span>
+                </a>
+                <!-- GoFood -->
+<a href="https://gofood.link/a/Q6eSkW5"
+   class="order-card order-gofood"
+   target="_blank"
+   rel="noopener">
+
+    <div class="order-card-icon">
+        <img src="assets/images/GoFood.png" alt="GoFood" class="order-icon">
+    </div>
+
+    <h3 class="order-card-title">GoFood</h3>
+
+    <p class="order-card-desc">
+        Pesan melalui aplikasi Gojek dan nikmati berbagai promo menarik
+    </p>
+
+    <span class="order-card-cta">
+        Buka GoFood →
+    </span>
+
+</a>
+
+<!-- GrabFood -->
+<a href="https://r.grab.com/g/6-20260226_010429_428A429A55E046BB8B98F4D5BEEFFC99_MEXMPS-6-C7DFC2DUCP5YJT"
+   class="order-card order-grabfood"
+   target="_blank"
+   rel="noopener">
+
+    <div class="order-card-icon">
+        <img src="assets/images/Grabfood.png" alt="GrabFood" class="order-icon">
+    </div>
+
+    <h3 class="order-card-title">GrabFood</h3>
+
+    <p class="order-card-desc">
+        Pesan via Grab dan dapatkan promo serta diskon menarik setiap hari
+    </p>
+
+    <span class="order-card-cta">
+        Buka GrabFood →
+    </span>
+
+</a>
+
+<!-- ShopeeFood -->
+<a href="https://spf.shopee.co.id/5q4wxYP81h"
+   class="order-card order-shopeefood"
+   target="_blank"
+   rel="noopener">
+
+    <div class="order-card-icon">
+        <img src="assets/images/ShopeeFood.png" alt="ShopeeFood" class="order-icon">
+    </div>
+
+    <h3 class="order-card-title">ShopeeFood</h3>
+
+    <p class="order-card-desc">
+        Pesan via ShopeeFood dan nikmati berbagai voucher serta promo eksklusif
+    </p>
+
+    <span class="order-card-cta">
+        Buka ShopeeFood →
+    </span>
+
+</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <footer class="footer" id="kontak">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="assets/images/logo.jpg" alt="Bakmie Medan Buatan NaiNai" class="footer-logo">
+                    <h3 class="footer-brand-name">Bakmie Medan<br>Buatan NaiNai</h3>
+                    <p class="footer-tagline">Cita Rasa Autentik Medan · Sejak 2024</p>
+                </div>
+                <div class="footer-info">
+                    <h4 class="footer-title">📍 Alamat</h4>
+                    <p class="footer-text">
+                        Perumahan Sektor 8A,<br>
+                        Kelapa Dua, Gading Serpong<br>
+                        Tangerang
+                    </p>
+                </div>
+                <div class="footer-info">
+                    <h4 class="footer-title">📞 Hubungi Kami</h4>
+                    <p class="footer-text">
+                        <a href="https://wa.me/6281292498669" class="footer-link" target="_blank" rel="noopener">
+                            +62 812-9249-8669
+                        </a>
+                    </p>
+                    <h4 class="footer-title" style="margin-top: 1.5rem;">📱 Sosial Media</h4>
+                    <a href="https://www.instagram.com/buatan.nainai" class="footer-social" target="_blank" rel="noopener">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        <span>@buatan.nainai</span>
+                    </a>
+                </div>
+                <div class="footer-info">
+                    <h4 class="footer-title">⏰ Jam Operasional</h4>
+                    <p class="footer-text">
+                        Setiap Hari<br>
+                        10:00 - 21:00 WIB
+                    </p>
+                    <p class="footer-note">*Dimsum Frozen bisa dipesan kapan saja via WhatsApp</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Bakmie Medan Buatan NaiNai. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/6281292498669?text=Halo%20NaiNai%2C%20saya%20mau%20pesan" class="whatsapp-float" target="_blank" rel="noopener" id="whatsapp-float" aria-label="Chat WhatsApp">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span class="whatsapp-float-text">Chat Kami</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
